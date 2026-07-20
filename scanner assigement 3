@@ -1,0 +1,36 @@
+SCANNER ASSIGEMENT
+*******************
+
+import java.util.Scanner;
+
+public class StudentDetails {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Student Name:gowsikan");
+
+        String studentName = sc.nextLine();
+
+        System.out.print("Enter Subject Name: automation");
+
+        String subjectName = sc.nextLine();
+
+        System.out.print("Enter Mark: 100 ");
+        int mark = sc.nextInt();
+
+        System.out.println("\nStudent Name: " + studentName);
+        System.out.println("Subject Name: " + subjectName);
+        System.out.println("Mark: " + mark);
+
+        sc.close();
+    }
+}
+
+------------------------------
+OUT PUT                       |
+                              |
+student name: gowsikan        |
+subject name: automation      |
+mark: 100                     |
+-------------------------------
